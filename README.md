@@ -6,7 +6,7 @@ Noiceland Blog Template – Angular Clone A responsive blog website built with A
 
 ---
 
-###Tech Stack:
+### Tech Stack:
 
 - Angular v20
 - TypeScript
